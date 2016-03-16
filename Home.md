@@ -10,4 +10,8 @@
 
 # Progress Report
 
+# Potential Errors
+1. ALU selection
+2. 4 bit registor for PS set up.
+
 
