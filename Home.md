@@ -1,0 +1,13 @@
+# TO DO
+1. Increase ALU selector bit (pending review)
+2. Match ALU operations to the control unit codes. **-Task Completed**
+
+# Questions & Ideas
+1. More complex ALU and selector bit size. ALU with more functions for bonus points?(TA review)
+
+# Edit History
+[Click here to view edit table](https://docs.google.com/spreadsheets/d/1Jl8brk-ZsdVph3qcudLrXtLExZWMVhbK9t5Gm0T3mXM/edit?usp=sharing)
+
+# Progress Report
+
+
