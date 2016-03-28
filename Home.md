@@ -1,6 +1,7 @@
 # TO DO
 1. Increase ALU selector bit (pending review)
 2. Match ALU operations to the control unit codes. **-Task Completed**
+3. Complete report for phase II
 
 # Questions & Ideas
 1. More complex ALU and selector bit size. ALU with more functions for bonus points?(TA review)
