@@ -5,6 +5,7 @@
 
 # Questions & Ideas
 1. More complex ALU and selector bit size. ALU with more functions for bonus points?(TA review)
+2. Functionality of control unit the same, so what to do with PS register? (ask TA).
 
 # Edit History
 [Click here to view edit table](https://docs.google.com/spreadsheets/d/1Jl8brk-ZsdVph3qcudLrXtLExZWMVhbK9t5Gm0T3mXM/edit?usp=sharing)
