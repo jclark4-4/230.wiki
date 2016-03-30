@@ -12,10 +12,12 @@
 [Click here to view edit table](https://docs.google.com/spreadsheets/d/1Jl8brk-ZsdVph3qcudLrXtLExZWMVhbK9t5Gm0T3mXM/edit?usp=sharing)
 
 # Progress Report
+ALU is verified as fully functioning, Completion of phase II processor can handle basic instructions.
 
 # Potential Errors
 1. ALU selection - _currently fine_
 2. 4 bit registor for PS set up. _currently fine_
 3. Immediate register input out of range. _verified as proper solution_
+4. writing back?
 
 
