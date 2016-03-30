@@ -14,8 +14,8 @@
 # Progress Report
 
 # Potential Errors
-1. ALU selection
-2. 4 bit registor for PS set up.
-3. Immediate register input out of range.
+1. ALU selection - _currently fine_
+2. 4 bit registor for PS set up. _currently fine_
+3. Immediate register input out of range. _verified as proper solution_
 
 
