@@ -11,8 +11,10 @@
 # Edit History
 [Click here to view edit table](https://docs.google.com/spreadsheets/d/1Jl8brk-ZsdVph3qcudLrXtLExZWMVhbK9t5Gm0T3mXM/edit?usp=sharing)
 
-# Progress Report
+# Progress Report & Document
 ALU is verified as fully functioning, Completion of phase II processor can handle basic instructions.
+
+[Documentation for Project](https://docs.google.com/document/d/1bEwJneL1OjbeFG3gz2Ssp6he0zCCi780YGH6IcxBL_E/edit?usp=sharing)
 
 # Potential Errors
 1. ALU selection - _currently fine_
