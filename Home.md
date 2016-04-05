@@ -22,4 +22,6 @@ ALU is verified as fully functioning, Completion of phase II processor can handl
 3. Immediate register input out of range. _verified as proper solution_
 4. writing back?
 
+Reporting Notes and Info:
 
+To get the speed, change the intervals in model Sims until the processor breaks.
