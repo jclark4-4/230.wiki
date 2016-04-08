@@ -7,7 +7,10 @@
 1. More complex ALU and selector bit size. ALU with more functions for bonus points?(TA review) **Yes if we add more functions we need a larger multiplexor and larger selector bit**
 2. Functionality of control unit the same, so what to do with PS register? (ask TA) **PS is longer term storage of the flags for multiple instructions, while ALU flags are from any time you call the ALU *Only need to worry about this for part 4.**.
 3. VHDL of given file "Immediate" error for "immed(6)...," why is bit out of range, should this value be changed?(ask TA) **Changing it to 4 was the right solustion**.
-
+4.MuxC
+5.Link
+6.Load/Store help
+7.
 # Edit History
 [Click here to view edit table](https://docs.google.com/spreadsheets/d/1Jl8brk-ZsdVph3qcudLrXtLExZWMVhbK9t5Gm0T3mXM/edit?usp=sharing)
 
