@@ -10,7 +10,7 @@
 4.MuxC
 5.Link
 6.Load/Store help
-7.
+7.Write Back
 # Edit History
 [Click here to view edit table](https://docs.google.com/spreadsheets/d/1Jl8brk-ZsdVph3qcudLrXtLExZWMVhbK9t5Gm0T3mXM/edit?usp=sharing)
 
