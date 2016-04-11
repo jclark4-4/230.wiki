@@ -17,6 +17,11 @@
 6.Load/Store help
 
 7.Write Back
+
+8.How to connect the board via wires?
+
+9.What is the reason for mux suggestion. data flow question. from control unit to memory or from memory to control unit?
+
 # Edit History
 [Click here to view edit table](https://docs.google.com/spreadsheets/d/1Jl8brk-ZsdVph3qcudLrXtLExZWMVhbK9t5Gm0T3mXM/edit?usp=sharing)
 
