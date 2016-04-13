@@ -3,6 +3,12 @@
 2. Match ALU operations to the control unit codes. **-Task Completed**
 3. Complete report for phase II
 
+FOR PHASE IV:
+1. CONNECT THE PROGRAM TO THE BOARD SO WE CAN SEE IT
+2. MAKE A PS
+3. TEST THE MOTHERFUCKING SHIT OUT OF IT
+4. Make it run continuously
+
 # Questions & Ideas
 1.More complex ALU and selector bit size. ALU with more functions for bonus points?(TA review) **Yes if we add more functions we need a larger multiplexor and larger selector bit**
 
