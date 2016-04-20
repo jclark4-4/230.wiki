@@ -9,6 +9,10 @@ FOR PHASE IV:
 3. TEST THE MOTHERFUCKING SHIT OUT OF IT
 4. Make it run continuously
 
+4/20
+Check MuxMA
+Determine why upper four bits are never 1
+
 # Questions & Ideas
 1.More complex ALU and selector bit size. ALU with more functions for bonus points?(TA review) **Yes if we add more functions we need a larger multiplexor and larger selector bit**
 
