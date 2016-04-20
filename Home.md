@@ -2,8 +2,14 @@
 1. Increase ALU selector bit (pending review)
 2. Match ALU operations to the control unit codes. **-Task Completed**
 3. Complete report for phase II
+##  Assembler:
+1. two new exception need to be added to the program. No such register exception, and can't write to r0 exception.
+2. set up locations for handling flag instructions
+3. finish conversions
+4. determine how to pull from hash tables effectively.
 
-FOR PHASE IV:
+
+## FOR PHASE IV:
 1. CONNECT THE PROGRAM TO THE BOARD SO WE CAN SEE IT
 2. MAKE A PS
 3. TEST THE MOTHERFUCKING SHIT OUT OF IT
