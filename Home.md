@@ -16,6 +16,7 @@
 3. TEST THE MOTHERFUCKING SHIT OUT OF IT
 4. Make it run continuously
 5. the load and store are flipped with source and destination always
+-- xxxxxxxxxx SRC DST Imm X
 
 4/20
 Check MuxMA
