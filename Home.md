@@ -22,6 +22,10 @@
 Check MuxMA
 Determine why upper four bits are never 1
 
+4/25
+LD : Source Dest
+STW : Dest Source
+
 # Questions & Ideas
 1.More complex ALU and selector bit size. ALU with more functions for bonus points?(TA review) **Yes if we add more functions we need a larger multiplexor and larger selector bit**
 
