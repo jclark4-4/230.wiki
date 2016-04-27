@@ -28,10 +28,15 @@ STW : Dest Source
 
 4/27
 -For the instructions on phase 5 do the follow:
+
 1. Load in each of the IO devices on the drumset (timer, restart bits, and done bits)
+
 2. Load a measure into a register and store it into the measure location (C000)
+
 3. Check if the done bit is set to 1, and if it is, jump to the end of the program
+
 4. Check if the restart bit. If it is 1 then jump to another loop in which 1 is added to the register that loads measures and jump back to stage 2
+
 5. Otherwise jump back and keep executing the measure bits
 
 # Questions & Ideas
