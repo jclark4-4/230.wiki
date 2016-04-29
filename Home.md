@@ -24,7 +24,6 @@ Determine why upper four bits are never 1
 
 4/25
 LD : Source Dest
-STW : Dest Source
 
 4/27
 -For the instructions on phase 5 do the follow:
